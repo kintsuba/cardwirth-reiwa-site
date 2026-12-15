@@ -50,51 +50,31 @@
     </div>
     <section class="principles" id="principles" aria-labelledby="principles-title">
       <div class="shell">
-        <h2 id="principles-title">3つの<span>RE</span></h2>
-        <article class="principle">
-          <h3><span>Re</span>build</h3>
-          <div class="principle-copy">
-            <h4>エンジンを一から作り直す</h4>
-            <p>シナリオの進行や戦闘など、ゲームの仕組みを一から組み直しました。画面や操作方法が変わっても、ゲームのルールはそのまま引き継げます。</p>
+        <div class="principles-reading">
+          <h2 id="principles-title">これまでの作品を、これからも <span class="principles-subtitle">― 3つのRE</span></h2>
+          <div class="principles-notes">
+            <article class="principle">
+              <h3>シナリオを動かす仕組みを作り直す <span class="principle-name" lang="en">Rebuild</span></h3>
+              <p>シナリオの進行や戦闘を処理するエンジンを、一から作り直しました。画面や操作が変わっても、シナリオ本来のルールに沿って遊べることを目指しています。</p>
+            </article>
+            <article class="principle">
+              <h3>ひとつの宿から、いろいろな作品へ <span class="principle-name" lang="en">Reunite</span></h3>
+              <p>クラシック、NEXT、Pyで作られたシナリオを、REIWAのひとつの宿から、同じ冒険者たちで遊べるよう開発しています。</p>
+            </article>
+            <article class="principle">
+              <h3>作品ごとの挙動を確かめる <span class="principle-name" lang="en">Respect</span></h3>
+              <p>既存のエンジンとREIWAで同じシナリオを動かし、進行や分岐に影響する違いを一つずつ確かめています。長年にわたって作られてきたシナリオを、作者に書き直してもらわなくても遊べるようにするためです。</p>
+            </article>
           </div>
-          <div class="diagram" aria-label="CardWirthREはゲーム進行、IWAは操作と表示を担当">
-            <div><strong>CardWirthRE</strong><small>ゲーム進行</small></div>
-            <span class="connection" aria-hidden="true"></span>
-            <div><strong>IWA</strong><small>操作・表示</small></div>
-          </div>
-        </article>
-        <article class="principle">
-          <h3><span>Re</span>unite</h3>
-          <div class="principle-copy">
-            <h4>異なる形式のシナリオをひとつの宿で</h4>
-            <p>クラシック、NEXT、Py。それぞれの形式で作られたシナリオを、REIWAのひとつの宿で遊べるように開発しています。同じ冒険者たちと、さまざまな作品の世界を旅することを目指しています。</p>
-          </div>
-          <div class="diagram inn-diagram" aria-label="クラシック、NEXT、PyのシナリオをREIWAのひとつの宿で">
-            <div class="inn-node"><strong>REIWAの宿</strong></div>
-            <div><strong>クラシック</strong><small>シナリオ</small></div>
-            <div><strong>NEXT</strong><small>シナリオ</small></div>
-            <div><strong>Py</strong><small>シナリオ</small></div>
-          </div>
-        </article>
-        <article class="principle">
-          <h3><span>Re</span>spect</h3>
-          <div class="principle-copy">
-            <h4>これまでに作られた作品を大切にする</h4>
-            <p>長年にわたって、多くの人たちがシナリオや素材を作り、CardWirthの世界を広げてきました。そうした作品をこれからも楽しめるよう、既存のエンジンと動作を比較しながら、互換性の向上に取り組んでいます。</p>
-          </div>
-          <div class="diagram file-diagram" aria-label="既存のシナリオファイルをCardWirthREで読み込む">
-            <div><strong>既存の作品</strong><small>シナリオファイル</small></div>
-            <span class="connection" aria-hidden="true"></span>
-            <div><strong>CardWirthRE</strong><small>読み込み</small></div>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
     <section class="download" id="download" aria-labelledby="download-title">
       <div class="shell download-inner">
         <div>
           <h2 id="download-title">Windows版</h2>
-          <p>CardWirthRE+IWAを組み合わせた、そのまま動かせる同梱版です。</p>
+          <p>CardWirthREとIWAを一つにまとめた同梱版です。どちらも別に用意する必要はありません。</p>
+          <p class="save-note">REIWAは専用の宿データを使います。いまのREIWAでは、他のエンジンの宿や中断データは直接読み込めません。REIWAで進めた分を、元の宿に戻すこともできません。</p>
           <p class="feedback">遊んでみた感想や不具合のご報告は、Xで <a href="https://x.com/intent/post?hashtags=CardWirthREIWA">#CardWirthREIWA</a> をつけてお気軽にどうぞ。<br>不具合は<a href="https://github.com/kintsuba/CardWirthRE/issues">GitHub Issues</a>でも受け付けています。</p>
         </div>
         <div class="download-actions">
