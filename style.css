@@ -38,7 +38,7 @@ nav a:hover, .site-footer a:last-child:hover { color: var(--paper); text-decorat
 .hero-copy > p:first-of-type { color: var(--soft); margin-block: 1.65rem 1.55rem; font-size: 1.12rem; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .58rem 1.25rem; background: var(--gold); color: #1b2c26; border: 1px solid transparent; border-radius: .35rem; font-weight: 700; line-height: 1.5; text-decoration: none; text-align: center; }
 .button:hover { background: #f4d9a5; }
-.download-note { margin-top: .5rem; color: var(--soft); font-size: .875rem; }
+.download-note { max-width: 19rem; text-wrap: balance; margin-top: .5rem; color: var(--soft); font-size: .875rem; }
 .hero-shot { position: relative; min-width: 0; }
 .hero-shot::before { content: ""; position: absolute; inset: -.85rem -.85rem 2.2rem .85rem; border: 1px solid #e7c78d5f; border-radius: .5rem; }
 .hero-shot img { position: relative; display: block; width: 100%; height: auto; border: 1px solid #cfb275; border-radius: .45rem; box-shadow: 0 1.4rem 3rem #0815138f; }
@@ -74,8 +74,8 @@ h2 { font: 600 clamp(1.9rem, 3.2vw, 2.9rem)/1.25 var(--section-heading); font-va
 .save-note { margin-top: .85rem; color: var(--soft); font-size: .91rem; line-height: 1.65; max-width: 42em; }
  .source { display: inline-block; margin-top: .8rem; color: var(--green); font-size: .9rem; }
 .feedback { margin-top: 1.2rem; color: var(--soft); font-size: .95rem; }
-.feedback a { color: var(--gold); white-space: nowrap; }
-.download-actions { flex: none; }
+.download-note a, .feedback a { color: var(--gold); white-space: nowrap; }
+.download-actions { flex: none; max-width: 100%; }
 .site-footer { border-top: 1px solid #ffffff24; }
 @media (max-width: 64rem) {
   .shell { width: calc(100% - 3.5rem); }
