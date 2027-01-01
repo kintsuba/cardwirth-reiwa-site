@@ -71,7 +71,6 @@ h2 { font: 600 clamp(1.9rem, 3.2vw, 2.9rem)/1.25 var(--section-heading); font-va
 .download, .site-footer { background: var(--deep); color: var(--paper); }
 .download-inner { display: flex; justify-content: space-between; align-items: start; gap: 1.4rem 2rem; padding-block: clamp(2.8rem, 6vw, 5rem); }
 .download h2 + p { color: var(--soft); margin-top: .8rem; }
-.save-note { margin-top: .85rem; color: var(--soft); font-size: .91rem; line-height: 1.65; max-width: 42em; }
  .source { display: inline-block; margin-top: .8rem; color: var(--green); font-size: .9rem; }
 .feedback { margin-top: 1.2rem; color: var(--soft); font-size: .95rem; }
 .download-note a, .feedback a { color: var(--gold); white-space: nowrap; }
